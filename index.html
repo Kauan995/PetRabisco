@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetRabisco | Desenhos divertidos de pets</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffdf9;
+    color: #29263d;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: #7657d5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29263d;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: #eee9ff;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #7657d5;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #625d70;
+    margin-bottom: 28px;
+}
+
+.button {
+    display: inline-block;
+    background: #7657d5;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 18px;
+    font-size: 20px;
+}
+
+.price {
+    background: #f1edff;
+}
+
+.price strong {
+    display: block;
+    font-size: 48px;
+    color: #7657d5;
+    margin: 20px;
+}
+
+.price p {
+    color: #625d70;
+    margin-bottom: 25px;
+}
+
+.order {
+    background: white;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.note {
+    color: #777;
+    font-size: 13px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #29263d;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PetRabisco</div>
+    <nav>
+        <a href="#galeria">Exemplos</a>
+        <a href="#preco">Preço</a>
+        <a href="#pedido">Encomendar</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Seu pet merece um <span>rabisco!</span></h1>
+    <p>Transformamos fotos de animais em desenhos divertidos e únicos.</p>
+    <a href="#pedido" class="button">Quero meu desenho</a>
+</div>
+
+<section id="galeria">
+    <h2>Conheça nosso estilo</h2>
+    <p class="subtitle">Cada pet ganha uma arte cheia de personalidade!</p>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=700" alt="Cachorro">
+            <h3>Cachorros</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=700" alt="Gato">
+            <h3>Gatos</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=700" alt="Calopsita">
+            <h3>Aves e outros pets</h3>
+        </div>
+    </div>
+</section>
+
+<section class="price" id="preco">
+    <h2>Um rabisco exclusivo!</h2>
+    <p>Uma arte divertida do seu animalzinho.</p>
+    <strong>R$ 15,00</strong>
+    <p>Faça sua encomenda pelo WhatsApp.</p>
+    <a href="#pedido" class="button">Encomendar agora</a>
+</section>
+
+<section class="order" id="pedido">
+    <h2>Faça sua encomenda</h2>
+    <p class="subtitle">Preencha as informações do seu pet.</p>
+
+    <form id="formulario">
+        <label>Nome do seu pet</label>
+        <input id="pet" type="text" placeholder="Ex: Bob" required>
+
+        <label>Qual animal é?</label>
+        <select id="animal" required>
+            <option value="">Selecione</option>
+            <option>Cachorro</option>
+            <option>Gato</option>
+            <option>Calopsita</option>
+            <option>Outro</option>
+        </select>
+
+        <label>Seu nome</label>
+        <input id="nome" type="text" placeholder="Seu nome" required>
+
+        <label>Seu WhatsApp</label>
+        <input id="telefone" type="tel" placeholder="Seu número" required>
+
+        <label>Instagram (opcional)</label>
+        <input id="instagram" type="text" placeholder="@seuinstagram">
+
+        <label>Conte um pouco sobre o desenho</label>
+        <textarea id="detalhes" placeholder="Alguma ideia especial?"></textarea>
+
+        <button class="button" type="submit">Enviar encomenda pelo WhatsApp</button>
+
+        <p class="note">
+            Depois de enviar, combine o pagamento e o envio da foto pelo WhatsApp.
+        </p>
+    </form>
+</section>
+
+<footer>
+    <h2>PetRabisco</h2>
+    <p>Porque todo pet merece uma arte especial!</p>
+    <p style="margin-top:15px;">© 2026 PetRabisco</p>
+</footer>
+
+<script>
+document.getElementById("formulario").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const pet = document.getElementById("pet").value;
+    const animal = document.getElementById("animal").value;
+    const nome = document.getElementById("nome").value;
+    const telefone = document.getElementById("telefone").value;
+    const instagram = document.getElementById("instagram").value || "Não informado";
+    const detalhes = document.getElementById("detalhes").value || "Nenhum";
+
+    const mensagem =
+        "Olá! Quero encomendar um desenho no PetRabisco!%0A%0A" +
+        "*Pet:* " + encodeURIComponent(pet) + "%0A" +
+        "*Animal:* " + encodeURIComponent(animal) + "%0A" +
+        "*Nome:* " + encodeURIComponent(nome) + "%0A" +
+        "*WhatsApp:* " + encodeURIComponent(telefone) + "%0A" +
+        "*Instagram:* " + encodeURIComponent(instagram) + "%0A" +
+        "*Detalhes:* " + encodeURIComponent(detalhes) + "%0A" +
+        "*Valor:* R$ 15,00";
+
+    window.open("https://wa.me/5531992417326?text=" + mensagem, "_blank");
+});
+</script>
+
+</body>
+</html>
